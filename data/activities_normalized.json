@@ -4639,5 +4639,18 @@
     "start_date_local": "2026-12-10T17:11:11Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-13",
+    "distance": 10030.0,
+    "elevation_gain": 0.0,
+    "id": "21334862673",
+    "moving_time": 3431.0,
+    "name": "Evening Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-13T18:51:50Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
