@@ -3239,6 +3239,15 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21378686568",
       "year": 2026
+    },
+    {
+      "date": "2026-12-18",
+      "hour": 15,
+      "name": "Afternoon Run",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21388652641",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -6240,6 +6249,15 @@
           "distance": 7911.8,
           "elevation_gain": 31.0,
           "moving_time": 2776.0
+        },
+        "2026-12-18": {
+          "activity_ids": [
+            "21388652641"
+          ],
+          "count": 1,
+          "distance": 6520.0,
+          "elevation_gain": 0.0,
+          "moving_time": 2391.0
         }
       },
       "WeightTraining": {
@@ -6491,7 +6509,7 @@
       }
     }
   },
-  "generated_at": "2026-12-17T19:30:33.490202+00:00",
+  "generated_at": "2026-12-18T19:28:09.156657+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/99942406",
   "repo": "rakale/git-sweaty",
