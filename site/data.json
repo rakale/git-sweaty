@@ -3266,6 +3266,15 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21431025666",
       "year": 2026
+    },
+    {
+      "date": "2026-12-24",
+      "hour": 12,
+      "name": "Lunch Run",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21452983503",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -6294,6 +6303,15 @@
           "distance": 12226.3,
           "elevation_gain": 33.0,
           "moving_time": 4303.0
+        },
+        "2026-12-24": {
+          "activity_ids": [
+            "21452983503"
+          ],
+          "count": 1,
+          "distance": 8240.0,
+          "elevation_gain": 0.0,
+          "moving_time": 2970.0
         }
       },
       "WeightTraining": {
@@ -6545,7 +6563,7 @@
       }
     }
   },
-  "generated_at": "2026-12-23T20:25:13.677381+00:00",
+  "generated_at": "2026-12-24T20:27:05.055229+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/99942406",
   "repo": "rakale/git-sweaty",
