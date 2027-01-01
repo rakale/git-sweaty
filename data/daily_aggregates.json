@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T21:10:40.342413+00:00",
+  "generated_at": "2027-01-01T21:33:39.321192+00:00",
   "years": {
     "2022": {
       "Ride": {
@@ -3329,6 +3329,30 @@
           "distance": 372.5,
           "elevation_gain": 0.0,
           "moving_time": 5889.0
+        }
+      }
+    },
+    "2027": {
+      "Ride": {
+        "2027-01-01": {
+          "activity_ids": [
+            "21546638606"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 2709.0
+        }
+      },
+      "WeightTraining": {
+        "2027-01-01": {
+          "activity_ids": [
+            "21547000028"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 1705.0
         }
       }
     }
